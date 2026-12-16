@@ -1,18 +1,18 @@
 ---
-updatedAt: 2026-12-15T00:12:54Z
-summary: "fixing charlotte's wait_for state handling and resolving Sopholeth's WebSocket and concurrency issues"
+updatedAt: 2026-12-16T01:49:21Z
+summary: "fixing charlotte's wait_for state timeouts and stabilizing Sopholeth's WebSocket relay and peer synchronization"
 projects:
-  - { repo: "charlotte", commits: 5, msg: "fixing wait_for state visibility and enabled checks, updating deps and testing on Node 26", latest_sha: "67c8c70", ts: "now", tag: c }
-  - { repo: "Sopholeth", commits: 8, msg: "resolving WebSocket relay races, deadlocks, and attachment handling in peer networking", latest_sha: "82fa5ad", ts: "3d", tag: g }
+  - { repo: "charlotte", commits: 5, msg: "fixing wait_for state visibility detection and clearing security vulnerabilities in v0.9.0", latest_sha: "67c8c70", ts: "1d", tag: c }
+  - { repo: "Sopholeth", commits: 8, msg: "resolving WebSocket relay deadlocks, peer synchronization races, and child attachment reliability", latest_sha: "82fa5ad", ts: "4d", tag: g }
 ---
 
 ## now.working
 
 _Auto-updated nightly. Public-repo commits only. Rendered on [wshoffner.dev](https://www.wshoffner.dev) in the now.working panel._
 
-**Right now:** fixing charlotte's wait_for state handling and resolving Sopholeth's WebSocket and concurrency issues
+**Right now:** fixing charlotte's wait_for state timeouts and stabilizing Sopholeth's WebSocket relay and peer synchronization
 
 | Project | Commits | Activity | Latest |
 |---|---|---|---|
-| charlotte | 5 | fixing wait_for state visibility and enabled checks, updating deps and testing on Node 26 | now |
-| Sopholeth | 8 | resolving WebSocket relay races, deadlocks, and attachment handling in peer networking | 3d |
+| charlotte | 5 | fixing wait_for state visibility detection and clearing security vulnerabilities in v0.9.0 | 1d |
+| Sopholeth | 8 | resolving WebSocket relay deadlocks, peer synchronization races, and child attachment reliability | 4d |
