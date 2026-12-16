@@ -1,18 +1,18 @@
 ---
-updatedAt: 2026-12-16T01:49:21Z
-summary: "fixing charlotte's wait_for state timeouts and stabilizing Sopholeth's WebSocket relay and peer synchronization"
+updatedAt: 2026-12-16T16:36:51Z
+summary: "Sopholeth receives stability improvements for WebSocket management and peer coordination, while charlotte refines cross-tab DOM tracking and security."
 projects:
-  - { repo: "charlotte", commits: 5, msg: "fixing wait_for state visibility detection and clearing security vulnerabilities in v0.9.0", latest_sha: "67c8c70", ts: "1d", tag: c }
-  - { repo: "Sopholeth", commits: 8, msg: "resolving WebSocket relay deadlocks, peer synchronization races, and child attachment reliability", latest_sha: "82fa5ad", ts: "4d", tag: g }
+  - { repo: "Sopholeth", commits: 8, msg: "stabilize WebSocket lifecycle, peer routing, and concurrent synchronization", latest_sha: "19039f6", ts: "1h", tag: g }
+  - { repo: "charlotte", commits: 8, msg: "improve cross-tab DOM-ID resolution and strengthen SSRF security checks", latest_sha: "ab04f9b", ts: "4h", tag: g }
 ---
 
 ## now.working
 
 _Auto-updated nightly. Public-repo commits only. Rendered on [wshoffner.dev](https://www.wshoffner.dev) in the now.working panel._
 
-**Right now:** fixing charlotte's wait_for state timeouts and stabilizing Sopholeth's WebSocket relay and peer synchronization
+**Right now:** Sopholeth receives stability improvements for WebSocket management and peer coordination, while charlotte refines cross-tab DOM tracking and security.
 
 | Project | Commits | Activity | Latest |
 |---|---|---|---|
-| charlotte | 5 | fixing wait_for state visibility detection and clearing security vulnerabilities in v0.9.0 | 1d |
-| Sopholeth | 8 | resolving WebSocket relay deadlocks, peer synchronization races, and child attachment reliability | 4d |
+| Sopholeth | 8 | stabilize WebSocket lifecycle, peer routing, and concurrent synchronization | 1h |
+| charlotte | 8 | improve cross-tab DOM-ID resolution and strengthen SSRF security checks | 4h |
