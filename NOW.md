@@ -1,18 +1,18 @@
 ---
-updatedAt: 2026-12-18T11:52:57Z
-summary: "Sopholeth receives infrastructure hardening with connection management and concurrency fixes; charlotte gains robustness in dom-ID scoping and cross-tab safety."
+updatedAt: 2026-12-19T11:22:36Z
+summary: "Sopholeth handles WebSocket connection management and peer synchronization; charlotte refines cross-tab DOM tracking and navigation security."
 projects:
-  - { repo: "Sopholeth", commits: 6, msg: "harden WebSocket lifecycle, rate limiting, and peer synchronization under shutdown", latest_sha: "19039f6", ts: "1d", tag: g }
-  - { repo: "charlotte", commits: 8, msg: "scope dom-IDs and state to documents, enforce cross-tab safety and SSRF validation", latest_sha: "ab04f9b", ts: "1d", tag: g }
+  - { repo: "Sopholeth", commits: 6, msg: "stabilizing WebSocket lifecycle, peer routing, and concurrent message queuing", latest_sha: "19039f6", ts: "2d", tag: g }
+  - { repo: "charlotte", commits: 8, msg: "refining cross-tab DOM-ID resolution, SSRF filtering, and navigation state consistency", latest_sha: "ab04f9b", ts: "2d", tag: g }
 ---
 
 ## now.working
 
 _Auto-updated nightly. Public-repo commits only. Rendered on [wshoffner.dev](https://www.wshoffner.dev) in the now.working panel._
 
-**Right now:** Sopholeth receives infrastructure hardening with connection management and concurrency fixes; charlotte gains robustness in dom-ID scoping and cross-tab safety.
+**Right now:** Sopholeth handles WebSocket connection management and peer synchronization; charlotte refines cross-tab DOM tracking and navigation security.
 
 | Project | Commits | Activity | Latest |
 |---|---|---|---|
-| Sopholeth | 6 | harden WebSocket lifecycle, rate limiting, and peer synchronization under shutdown | 1d |
-| charlotte | 8 | scope dom-IDs and state to documents, enforce cross-tab safety and SSRF validation | 1d |
+| Sopholeth | 6 | stabilizing WebSocket lifecycle, peer routing, and concurrent message queuing | 2d |
+| charlotte | 8 | refining cross-tab DOM-ID resolution, SSRF filtering, and navigation state consistency | 2d |
