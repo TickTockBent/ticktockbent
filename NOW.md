@@ -1,18 +1,18 @@
 ---
-updatedAt: 2026-12-19T11:22:36Z
-summary: "Sopholeth handles WebSocket connection management and peer synchronization; charlotte refines cross-tab DOM tracking and navigation security."
+updatedAt: 2026-12-20T11:29:35Z
+summary: "securing charlotte's HTTP filesystem access and hardening Sopholeth's WebSocket connection handling"
 projects:
-  - { repo: "Sopholeth", commits: 6, msg: "stabilizing WebSocket lifecycle, peer routing, and concurrent message queuing", latest_sha: "19039f6", ts: "2d", tag: g }
-  - { repo: "charlotte", commits: 8, msg: "refining cross-tab DOM-ID resolution, SSRF filtering, and navigation state consistency", latest_sha: "ab04f9b", ts: "2d", tag: g }
+  - { repo: "charlotte", commits: 8, msg: "securing HTTP filesystem access, fixing SSRF vulnerabilities, and stabilizing cross-tab navigation", latest_sha: "c15f8dd", ts: "16h", tag: c }
+  - { repo: "Sopholeth", commits: 7, msg: "hardening WebSocket connection lifecycle, adding message size limits, and fixing concurrent data rac", latest_sha: "351d99a", ts: "16h", tag: c }
 ---
 
 ## now.working
 
 _Auto-updated nightly. Public-repo commits only. Rendered on [wshoffner.dev](https://www.wshoffner.dev) in the now.working panel._
 
-**Right now:** Sopholeth handles WebSocket connection management and peer synchronization; charlotte refines cross-tab DOM tracking and navigation security.
+**Right now:** securing charlotte's HTTP filesystem access and hardening Sopholeth's WebSocket connection handling
 
 | Project | Commits | Activity | Latest |
 |---|---|---|---|
-| Sopholeth | 6 | stabilizing WebSocket lifecycle, peer routing, and concurrent message queuing | 2d |
-| charlotte | 8 | refining cross-tab DOM-ID resolution, SSRF filtering, and navigation state consistency | 2d |
+| charlotte | 8 | securing HTTP filesystem access, fixing SSRF vulnerabilities, and stabilizing cross-tab navigation | 16h |
+| Sopholeth | 7 | hardening WebSocket connection lifecycle, adding message size limits, and fixing concurrent data rac | 16h |
