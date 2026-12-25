@@ -1,18 +1,18 @@
 ---
-updatedAt: 2026-12-24T13:04:58Z
-summary: "charlotte and Sopholeth receive security and stability updates, addressing filesystem access controls and concurrent connection handling."
+updatedAt: 2026-12-25T12:56:26Z
+summary: "refining Sopholeth's replication and audit systems, improving charlotte's dialog and tab management"
 projects:
-  - { repo: "charlotte", commits: 8, msg: "securing HTTP filesystem access and fixing cross-tab dom-ID routing with SSRF classification", latest_sha: "c15f8dd", ts: "4d", tag: c }
-  - { repo: "Sopholeth", commits: 7, msg: "hardening WebSocket connection management, rate limiting, and fixing data races in peer synchronizat", latest_sha: "351d99a", ts: "4d", tag: c }
+  - { repo: "Sopholeth", commits: 8, msg: "hardening replication logic, peer validation, and store audit compliance across substrates", latest_sha: "299d36e", ts: "5h", tag: g }
+  - { repo: "charlotte", commits: 5, msg: "fixing dialog interaction, tab focus behavior, and test infrastructure stability", latest_sha: "c968f00", ts: "7h", tag: c }
 ---
 
 ## now.working
 
 _Auto-updated nightly. Public-repo commits only. Rendered on [wshoffner.dev](https://www.wshoffner.dev) in the now.working panel._
 
-**Right now:** charlotte and Sopholeth receive security and stability updates, addressing filesystem access controls and concurrent connection handling.
+**Right now:** refining Sopholeth's replication and audit systems, improving charlotte's dialog and tab management
 
 | Project | Commits | Activity | Latest |
 |---|---|---|---|
-| charlotte | 8 | securing HTTP filesystem access and fixing cross-tab dom-ID routing with SSRF classification | 4d |
-| Sopholeth | 7 | hardening WebSocket connection management, rate limiting, and fixing data races in peer synchronizat | 4d |
+| Sopholeth | 8 | hardening replication logic, peer validation, and store audit compliance across substrates | 5h |
+| charlotte | 5 | fixing dialog interaction, tab focus behavior, and test infrastructure stability | 7h |
